@@ -1,26 +1,8 @@
----
-title: Indice della wiki MiiClock
-aliases:
-  - MiiClock Wiki
-  - Indice progetto X04G
-tags:
-  - miiclock
-  - x04g
-  - wiki
-  - rag
-  - indice
-status: canonico
-versione_documentazione: 1.0.0-RC1
-release_firmware: "0.1.16 (028)"
-release_launcher: "0.25.2 (51)"
-last_reviewed: 2026-10-08
-tipo: navigazione
----
 
 # Indice della wiki MiiClock
 
 > [!abstract]
-> Questa cartella è la documentazione canonica di rilascio del progetto **MiiClock** per **Xiaomi Mi Smart Clock X04G**. È pensata sia per la lettura in Obsidian sia per un RAG: ogni documento è tematico, ha metadati espliciti, distingue fatti correnti, storico e piano futuro, e rimanda ai documenti collegati.
+> Questa Wiki è la documentazione pubblica di rilascio del progetto **MiiClock** per **Xiaomi Mi Smart Clock X04G**. Ogni pagina è tematica, distingue fatti correnti, storico e piano futuro e rimanda alle pagine collegate. I file sorgente strutturati per Obsidian e RAG restano nel repository di progetto.
 
 ## Come leggere la wiki
 
@@ -69,7 +51,7 @@ La fonte verificabile di ogni asserzione rimane nel repository. In particolare:
 2. Non inserire password, token, chiavi private, indirizzi personali, seriali, MAC o backup `userdata`.
 3. Dichiarare espressamente se un risultato è **host/CI**, **firmware costruito**, **flashato**, oppure **accettato fisicamente**.
 4. Per una funzione futura, aggiornare [Implementazioni future](12-Implementazioni-Future) invece di farla apparire come parte della RC1.
-5. Mantenere i collegamenti in stile Obsidian quando si rinominano file.
+5. Mantenere aggiornati i collegamenti Markdown della Wiki quando si rinominano pagine.
 
 ## Stato del perimetro
 

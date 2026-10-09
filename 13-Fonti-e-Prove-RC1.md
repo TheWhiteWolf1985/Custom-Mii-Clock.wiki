@@ -1,21 +1,3 @@
----
-title: Fonti pubbliche e prove della RC1
-aliases:
-  - Audit pubblico RC1
-  - Fonti RC1
-tags:
-  - miiclock
-  - x04g
-  - rc1
-  - audit
-  - public-release
-status: pubblico
-versione_documentazione: 1.0.0-RC1
-release_firmware: "0.1.16 (028)"
-release_launcher: "0.25.2 (51)"
-last_reviewed: 2026-10-08
-tipo: riferimento
----
 
 # Fonti pubbliche e prove della RC1
 

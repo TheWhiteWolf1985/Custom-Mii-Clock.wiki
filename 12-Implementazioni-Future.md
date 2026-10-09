@@ -1,19 +1,3 @@
----
-title: Implementazioni future MiiClock
-aliases:
-  - Roadmap MiiClock
-  - Backlog post RC1
-tags:
-  - miiclock
-  - roadmap
-  - future
-  - backlog
-  - post-rc1
-status: pianificato
-versione_documentazione: 1.0.0-RC1
-last_reviewed: 2026-10-08
-tipo: roadmap
----
 
 # Implementazioni future MiiClock
 

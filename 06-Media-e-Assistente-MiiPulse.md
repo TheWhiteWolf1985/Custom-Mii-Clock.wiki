@@ -1,22 +1,3 @@
----
-title: Media, Google Assistant e overlay MiiPulse
-aliases:
-  - MiiPulse
-  - Media MiiClock
-  - Assistant Overlay
-tags:
-  - miiclock
-  - media
-  - google-assistant
-  - miipulse
-  - mediasession
-  - overlay
-status: canonico
-versione_documentazione: 1.0.0-RC1
-release_launcher: "0.25.2 (51)"
-last_reviewed: 2026-10-08
-tipo: funzionalita
----
 
 # Media, Google Assistant e overlay MiiPulse
 

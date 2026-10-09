@@ -1,20 +1,3 @@
----
-title: Decisioni, rischi e limiti della RC1
-aliases:
-  - ADR MiiClock
-  - Rischi RC1
-  - Limiti MiiClock
-tags:
-  - miiclock
-  - decisions
-  - risks
-  - security
-  - rc1
-status: canonico
-versione_documentazione: 1.0.0-RC1
-last_reviewed: 2026-10-08
-tipo: governance
----
 
 # Decisioni, rischi e limiti della RC1
 

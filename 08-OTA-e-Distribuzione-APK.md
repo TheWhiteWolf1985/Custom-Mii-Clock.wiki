@@ -1,22 +1,3 @@
----
-title: OTA e distribuzione dell APK MiiClock
-aliases:
-  - OTA MiiClock
-  - Distribuzione APK
-  - Release APK
-tags:
-  - miiclock
-  - ota
-  - apk
-  - github-releases
-  - signing
-  - rollback
-status: canonico
-versione_documentazione: 1.0.0-RC1
-release_launcher: "0.25.2 (51)"
-last_reviewed: 2026-10-08
-tipo: distribuzione
----
 
 # OTA e distribuzione dell'APK MiiClock
 

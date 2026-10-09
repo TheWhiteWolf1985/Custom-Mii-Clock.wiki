@@ -1,21 +1,3 @@
----
-title: Servizi locali: calendario, meteo e sveglie
-aliases:
-  - Funzioni locali MiiClock
-  - Calendario Meteo Sveglie
-tags:
-  - miiclock
-  - calendar
-  - weather
-  - alarms
-  - met-norway
-  - offline-first
-status: canonico
-versione_documentazione: 1.0.0-RC1
-release_launcher: "0.25.2 (51)"
-last_reviewed: 2026-10-08
-tipo: funzionalita
----
 
 # Servizi locali: calendario, meteo e sveglie
 

@@ -1,22 +1,3 @@
----
-title: Integrazione Home Assistant, WebView e MQTT
-aliases:
-  - Home Assistant MiiClock
-  - MQTT MiiClock
-  - WebView Home Assistant
-tags:
-  - miiclock
-  - home-assistant
-  - mqtt
-  - webview
-  - keyboard
-  - privacy
-status: canonico
-versione_documentazione: 1.0.0-RC1
-release_launcher: "0.25.2 (51)"
-last_reviewed: 2026-10-08
-tipo: integrazione
----
 
 # Integrazione Home Assistant, WebView e MQTT
 

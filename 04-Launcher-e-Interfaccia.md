@@ -1,21 +1,3 @@
----
-title: Launcher MiiClock e interfaccia utente
-aliases:
-  - Interfaccia MiiClock
-  - Launcher X04G
-tags:
-  - miiclock
-  - launcher
-  - ui
-  - home
-  - settings
-  - i18n
-status: canonico
-versione_documentazione: 1.0.0-RC1
-release_launcher: "0.25.2 (51)"
-last_reviewed: 2026-10-08
-tipo: applicazione
----
 
 # Launcher MiiClock e interfaccia utente
 

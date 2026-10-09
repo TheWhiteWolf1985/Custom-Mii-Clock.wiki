@@ -1,21 +1,3 @@
----
-title: Ambienti, toolchain e operatività del progetto
-aliases:
-  - Toolchain MiiClock
-  - Ambienti di build
-  - Operatività X04G
-tags:
-  - miiclock
-  - toolchain
-  - xubuntu
-  - forgejo
-  - vault
-  - ci
-status: canonico
-versione_documentazione: 1.0.0-RC1
-last_reviewed: 2026-10-08
-tipo: operativita
----
 
 # Ambienti, toolchain e operatività del progetto
 

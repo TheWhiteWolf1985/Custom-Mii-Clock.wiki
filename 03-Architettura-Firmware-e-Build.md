@@ -1,22 +1,3 @@
----
-title: Architettura firmware e build riproducibile
-aliases:
-  - Firmware MiiClock
-  - Build firmware X04G
-tags:
-  - miiclock
-  - x04g
-  - firmware
-  - avb
-  - product
-  - reproducible-build
-status: canonico
-versione_documentazione: 1.0.0-RC1
-release_firmware: "0.1.16 (028)"
-release_launcher: "0.25.2 (51)"
-last_reviewed: 2026-10-08
-tipo: architettura
----
 
 # Architettura firmware e build riproducibile
 

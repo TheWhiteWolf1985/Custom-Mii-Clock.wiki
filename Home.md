@@ -1,15 +1,3 @@
----
-title: MiiClock X04G Wiki
-tags:
-  - miiclock
-  - x04g
-  - wiki
-  - release
-status: pubblico
-versione_documentazione: 1.0.0-RC1
-release_firmware: "0.1.16 (028)"
-release_launcher: "0.25.2 (51)"
----
 
 # MiiClock X04G Wiki
 

@@ -1,20 +1,3 @@
----
-title: Hardware, firmware stock e reverse engineering X04G
-aliases:
-  - Reverse engineering X04G
-  - Firmware stock MiiClock
-tags:
-  - miiclock
-  - x04g
-  - hardware
-  - firmware-stock
-  - reverse-engineering
-  - mediatek
-status: canonico
-versione_documentazione: 1.0.0-RC1
-last_reviewed: 2026-10-08
-tipo: architettura
----
 
 # Hardware, firmware stock e reverse engineering X04G
 

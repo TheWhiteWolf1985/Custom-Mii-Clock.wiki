@@ -1,22 +1,8 @@
----
-title: Glossario MiiClock
-aliases:
-  - Glossario X04G
-tags:
-  - miiclock
-  - glossary
-  - rag
-  - x04g
-status: canonico
-versione_documentazione: 1.0.0-RC1
-last_reviewed: 2026-10-08
-tipo: riferimento
----
 
 # Glossario MiiClock
 
 > [!abstract]
-> Vocabolario controllato della wiki. Usare questi termini in modo coerente migliora sia la lettura in Obsidian sia il recupero semantico nel RAG.
+> Vocabolario controllato della Wiki. Usare questi termini in modo coerente migliora la leggibilità pubblica e il recupero semantico nel RAG dei sorgenti di progetto.
 
 | Termine | Significato nel progetto |
 | --- | --- |

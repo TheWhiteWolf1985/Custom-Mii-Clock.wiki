@@ -1,22 +1,3 @@
----
-title: Flash, recovery e quality gate X04G
-aliases:
-  - Flash sicuro X04G
-  - Recovery MiiClock
-  - Quality gate firmware
-tags:
-  - miiclock
-  - x04g
-  - fastboot
-  - recovery
-  - rollback
-  - quality-gate
-status: canonico
-versione_documentazione: 1.0.0-RC1
-release_firmware: "0.1.16 (028)"
-last_reviewed: 2026-10-08
-tipo: procedura
----
 
 # Flash, recovery e quality gate X04G
 
