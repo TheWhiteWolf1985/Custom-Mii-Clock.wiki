@@ -23,33 +23,55 @@ Aprire il terminale e installare gli strumenti necessari:
 
 ```bash
 sudo apt update
-sudo apt install --yes android-sdk-platform-tools openssl unzip
+sudo apt install --yes git curl android-sdk-platform-tools openssl unzip
 fastboot --version
 adb --version
 ```
 
 Gli ultimi due comandi devono stampare una versione. Se `fastboot` o `adb` non vengono trovati, fermarsi e correggere l'installazione prima di collegare il Clock in bootloader.
 
-## 2. Scaricare esattamente gli asset della RC1
+## 2. Clonare il repository ufficiale
 
-Aprire la [release MiiClock 1.0.0-RC1 — X04G](https://github.com/TheWhiteWolf1985/Custom-Mii-Clock/releases/tag/v1.0.0-RC1). Creare una cartella locale dedicata e scaricare al suo interno i quattro asset seguenti:
+Il clone contiene la documentazione, le chiavi pubbliche e i riferimenti ufficiali. Le immagini firmware, deliberatamente, non sono nel repository Git: sono asset firmati della Release e verranno scaricati nel passo successivo.
+
+Nel terminale eseguire:
+
+```bash
+cd ~/Downloads
+git clone --depth 1 --branch main \
+  https://github.com/TheWhiteWolf1985/Custom-Mii-Clock.git
+cd Custom-Mii-Clock
+mkdir -p release/1.0.0-RC1
+cp keys/miiclock-ota-manifest-v1-public.pem release/1.0.0-RC1/
+cd release/1.0.0-RC1
+```
+
+La chiave pubblica necessaria alla verifica ora è già nella cartella di lavoro. Il comando deve terminare senza errori e `ls` deve mostrare `miiclock-ota-manifest-v1-public.pem`.
+
+## 3. Scaricare gli asset firmati della Release
+
+Dalla cartella `release/1.0.0-RC1` appena creata, eseguire questo unico comando:
+
+```bash
+curl --fail --location --remote-name \
+  https://github.com/TheWhiteWolf1985/Custom-Mii-Clock/releases/download/v1.0.0-RC1/miiclock-x04g-firmware-1.0.0-RC1.zip \
+  https://github.com/TheWhiteWolf1985/Custom-Mii-Clock/releases/download/v1.0.0-RC1/miiclock-x04g-firmware-1.0.0-RC1-SHA256SUMS.txt \
+  https://github.com/TheWhiteWolf1985/Custom-Mii-Clock/releases/download/v1.0.0-RC1/firmware-manifest.json \
+  https://github.com/TheWhiteWolf1985/Custom-Mii-Clock/releases/download/v1.0.0-RC1/firmware-manifest.sig
+```
+
+Il comando deve scaricare esattamente questi quattro asset:
 
 1. `miiclock-x04g-firmware-1.0.0-RC1.zip`
 2. `miiclock-x04g-firmware-1.0.0-RC1-SHA256SUMS.txt`
 3. `firmware-manifest.json`
 4. `firmware-manifest.sig`
 
-Scaricare inoltre la [chiave pubblica del manifest](https://github.com/TheWhiteWolf1985/Custom-Mii-Clock/blob/main/keys/miiclock-ota-manifest-v1-public.pem) dal repository e salvarla nella stessa cartella con questo nome:
+Non usare immagini singole da fonti diverse, dump community, asset di LX04 o file con nome simile provenienti da altre release.
 
-```text
-miiclock-ota-manifest-v1-public.pem
-```
+## 4. Verificare download e manifest
 
-Non scaricare immagini singole da fonti diverse, dump community, asset di LX04 o file con nome simile provenienti da altre release.
-
-## 3. Verificare download e manifest
-
-Nel terminale, entrare nella cartella che contiene i cinque file scaricati e verificare prima i checksum:
+Restando nella stessa cartella, verificare prima i checksum:
 
 ```bash
 sha256sum -c miiclock-x04g-firmware-1.0.0-RC1-SHA256SUMS.txt
@@ -63,9 +85,9 @@ openssl dgst -sha256 \
   -signature firmware-manifest.sig firmware-manifest.json
 ```
 
-Il risultato deve essere `Verified OK`. Qualunque checksum o firma non valida è una **stop condition**: cancellare il download e ripartire dalla pagina Release, senza flashare nulla.
+Il risultato deve essere `Verified OK`. Qualunque checksum o firma non valida è una **stop condition**: non flashare nulla; creare una nuova cartella di lavoro e ripetere il clone e il download.
 
-## 4. Estrarre il bundle firmware
+## 5. Estrarre il bundle firmware
 
 Dalla stessa cartella, creare una directory pulita ed estrarre il bundle:
 
@@ -77,12 +99,34 @@ cd firmware-rc1
 
 La directory estratta deve contenere `images/` con le immagini indicate nei comandi sotto. Non rinominare, non sostituire e non modificare le immagini.
 
-## 5. Entrare nel bootloader nel modo corretto
+## 6. Entrare in Recovery e poi nel bootloader
 
-1. Sul Clock aprire **Recovery**.
-2. Selezionare **Reboot to bootloader**. Il solo menu Fastboot di Recovery non è sufficiente sul modello X04G.
-3. Collegare il cavo USB dati al PC.
-4. Dal terminale eseguire per tre volte:
+Questa sequenza usa i tre tasti fisici del Clock: **VOL+**, **VOL−** e **Mute**. Sullo X04G la schermata iniziale di Recovery mostra esattamente la scritta inglese **`No command`**: non è un errore né un brick.
+
+### 6.1 Aprire Android Recovery da Clock spento
+
+1. Spegnere completamente il Clock; se non è disponibile un normale arresto, scollegare il cavo di alimentazione/USB e attendere che lo schermo sia nero.
+2. Tenere premuti **contemporaneamente VOL+ e VOL−**.
+3. Continuando a tenere entrambi i tasti premuti, ricollegare l'alimentazione e il cavo USB dati al PC.
+4. Attendere la schermata nera con l'icona Android e la scritta **`No command`**, poi rilasciare **VOL+ e VOL−**.
+5. Premere e tenere premuto **Mute**; mentre Mute è premuto, premere e rilasciare subito **VOL+**.
+6. Rilasciare Mute: deve apparire il menu **Android Recovery**.
+
+> [!important]
+> Per aprire il menu da `No command` si usa **Mute + VOL+**. **VOL− non apre Recovery**: viene usato dopo, per spostare la selezione nel menu. Se il Clock riparte normalmente o resta su `No command`, scollegare l'alimentazione, attendere lo schermo nero e ripetere la sequenza senza tenere i pulsanti oltre il necessario.
+
+### 6.2 Selezionare il bootloader realmente utilizzabile
+
+1. Nel menu Android Recovery usare **VOL+** e **VOL−** per spostare l'evidenziazione.
+2. Evidenziare **Reboot to bootloader**.
+3. Premere **Mute** una volta per confermare.
+4. Attendere la schermata di bootloader/fastboot e lasciare il Clock collegato al PC.
+
+Non fermarsi a un generico menu Fastboot: sullo X04G il percorso affidabile è sempre **Recovery → Reboot to bootloader**. Solo dopo questo passaggio si verifica Fastboot dal terminale.
+
+### 6.3 Verificare il device dal PC
+
+Dal terminale eseguire per tre volte:
 
 ```bash
 sudo fastboot getvar product
@@ -96,7 +140,7 @@ product: mico_x04g
 
 `fastboot devices` oppure il solo VID/PID USB Google non costituiscono una verifica sufficiente. Se `getvar` si blocca, non forzare il flash: tornare in Recovery e ripetere **Reboot to bootloader**.
 
-## 6. Flash del firmware RC1
+## 7. Flash del firmware RC1
 
 Restando nella cartella estratta del bundle, eseguire i comandi **uno alla volta**, aspettando `OKAY` al termine di ogni riga:
 
@@ -118,7 +162,7 @@ sudo fastboot reboot
 3. non usare `erase`, `format` o flag che disabilitano AVB;
 4. applicare solo un rollback verificato per il proprio dispositivo o chiedere assistenza con l'output completo del comando fallito.
 
-## 7. Primo avvio e controlli essenziali
+## 8. Primo avvio e controlli essenziali
 
 Il primo avvio può richiedere fino a dieci minuti. Non scollegare o togliere alimentazione durante questo tempo.
 
