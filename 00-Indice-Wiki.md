@@ -19,6 +19,7 @@
 2. [Hardware, stock e reverse engineering](02-Hardware-Stock-e-Reverse-Engineering) — origine del lavoro, layout del device e conoscenze acquisite dal firmware originale.
 3. [Architettura firmware e build](03-Architettura-Firmware-e-Build) — immagine `product`, AVB, integrazione del launcher e riproducibilità.
 4. [Flash, recovery e quality gate](10-Flash-Recovery-e-Quality-Gates) — procedura sicura, rollback e condizioni di stop.
+5. [Guida di installazione firmware RC1](14-Guida-Installazione-Firmware-RC1) — preparazione della postazione, asset, verifica e primo flash per tester X04G.
 
 ### Launcher e funzioni utente
 

@@ -9,6 +9,7 @@ Questa Wiki raccoglie il perimetro della release, l'architettura firmware e laun
 
 - [Indice completo della documentazione](00-Indice-Wiki)
 - [Identità della release RC1](01-Identita-Release-RC1)
+- [Guida di installazione firmware](14-Guida-Installazione-Firmware-RC1)
 - [Installazione, flash e recovery](10-Flash-Recovery-e-Quality-Gates)
 - [OTA e distribuzione APK](08-OTA-e-Distribuzione-APK)
 - [Implementazioni future](12-Implementazioni-Future)
