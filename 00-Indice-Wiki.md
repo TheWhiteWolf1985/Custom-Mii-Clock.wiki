@@ -6,6 +6,9 @@
 
 ## Come leggere la wiki
 
+- **Percorso aggiornato per tester:** [Installer Linux1.5.2 e firmware032](15-MiiClock-Installer-Linux).
+  Le pagine dedicate alla RC1 mantengono le versioni e i limiti di quella release;
+  non usarle per mescolare i suoi manifest/asset con032.
 - **Stato corrente** indica ciò che appartiene alla baseline RC1 o alla relativa pipeline verificata.
 - **Storico** descrive decisioni e tentativi precedenti: è utile per non ripetere errori, ma non sostituisce la configurazione corrente.
 - **Futuro** contiene soltanto lavoro non incluso nella release candidata. È raccolto principalmente in [Implementazioni future](12-Implementazioni-Future).

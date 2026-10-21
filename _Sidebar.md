@@ -8,6 +8,7 @@
 - [Identità RC1](01-Identita-Release-RC1)
 - [Hardware e stock](02-Hardware-Stock-e-Reverse-Engineering)
 - [Architettura firmware](03-Architettura-Firmware-e-Build)
+- [Installer Linux e firmware 032](15-MiiClock-Installer-Linux)
 - [Guida installazione RC1](14-Guida-Installazione-Firmware-RC1)
 - [Flash e recovery](10-Flash-Recovery-e-Quality-Gates)
 
