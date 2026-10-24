@@ -5,6 +5,12 @@ Documentazione pubblica MiiClock per **Xiaomi Mi Smart Clock X04G** (`mico_x04g`
 Le pagine RC1 conservano il contesto di quella release; il percorso guidato
 aggiornato è [Installer 1.5.2 e firmware 032](15-MiiClock-Installer-Linux).
 
+Release corrente **RC per tester**: firmware **0.1.20 (032)** con launcher
+**0.26.5 / versionCode58**. Disponibile anche
+[l'APK separato firmato](https://github.com/TheWhiteWolf1985/Custom-Mii-Clock/releases/tag/launcher-v0.26.5),
+byte-identico a quello integrato. Non è una promozione al canale OTA stabile;
+leggere compatibilità e limiti nella pagina [OTA](08-OTA-e-Distribuzione-APK).
+
 Questa Wiki raccoglie il perimetro della release, l'architettura firmware e launcher, le funzioni disponibili, le procedure di aggiornamento e i limiti noti. Non è compatibile con LX04 o altri smart display Xiaomi.
 
 ## Inizia qui

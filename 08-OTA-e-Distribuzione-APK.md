@@ -6,6 +6,25 @@
 
 ## Separazione fra firmware e OTA
 
+### RC corrente — 2026-10-24
+
+[Launcher0.26.5 / code58](https://github.com/TheWhiteWolf1985/Custom-Mii-Clock/releases/tag/launcher-v0.26.5)
+è una **prerelease per tester**: APK, manifest originale firmato, firma detached
+e SHA256SUMS. È byte-identico alla copia nel firmware **0.1.20 (032)**.
+Il range firmato è firmware027–032; i fix nativi bootstrap/HOME richiedono però032
+e non vengono installati tramite il solo APK.
+
+Il controllo automatico usa `/releases/latest`: questa prerelease non sostituisce
+la release stabile e non viene proposta automaticamente. È disponibile il download
+manuale dell'APK firmato, senza flash o reset. Non mischiare manifest di altre versioni.
+
+La prima migrazione da versioni con watchdog legacy usa inizialmente il vecchio
+watchdog: il nuovo health check non può garantirne retroattivamente il recupero.
+Il collaudo fisico completo di questa migrazione resta da eseguire; trattarlo
+come test controllato, con backup e recupero disponibili, non come qualifica PASS.
+
+### Confronto dei canali
+
 | Canale | Aggiorna | Richiede fastboot | Rollback principale |
 | --- | --- | --- | --- |
 | Firmware | `product`/`super` e AVB autorizzati | sì | immagini firmware verificate |
