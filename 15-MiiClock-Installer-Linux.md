@@ -4,6 +4,14 @@ Questa pagina riguarda **Installer 1.5.2**, firmware **0.1.20 (032)** e launcher
 **0.26.5 / versionCode 58**. Le guide RC1/RC2 restano documentazione delle
 rispettive versioni: non mescolare archivi, manifest o firme di release diverse.
 
+[Riepilogo della RC e download dei tre componenti](https://github.com/TheWhiteWolf1985/Custom-Mii-Clock/blob/main/RELEASE-CANDIDATE.md).
+Il README interno allo ZIP032 è una nota storica conservata insieme al bundle
+firmato: i richiami a installerRC1 e divieto assoluto di factory reset non sono
+la procedura corrente. Per la prima installazione pulita seguire questa guida:
+backup personale, sblocco verificato e reset manuale **dopo** il flash completo.
+Non alterare chiavi AVB o ribloccare il bootloader. Un aggiornamento del solo APK
+non richiede reset. I file firmati non sono stati sostituiti per correggere il testo.
+
 ## Prima di iniziare
 
 - Solo **Xiaomi Mi Smart Clock X04G**, product `mico_x04g`. Non LX04.

@@ -2,6 +2,7 @@
 # MiiClock X04G Wiki
 
 Documentazione pubblica MiiClock per **Xiaomi Mi Smart Clock X04G** (`mico_x04g`).
+[Release candidate corrente: installer, firmware e APK](https://github.com/TheWhiteWolf1985/Custom-Mii-Clock/blob/main/RELEASE-CANDIDATE.md).
 Le pagine RC1 conservano il contesto di quella release; il percorso guidato
 aggiornato è [Installer 1.5.2 e firmware 032](15-MiiClock-Installer-Linux).
 
